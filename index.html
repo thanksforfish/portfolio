@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0f1013">
+<meta name="theme-color" content="#0f1024">
 <title>Adam Allingham, graphic designer</title>
 <meta name="description" content="Portfolio of Adam Allingham, graphic designer with print production experience: book covers, branding, packaging, catalogs, logos and digital design.">
 <script>document.documentElement.className='js'</script>
@@ -12,14 +12,17 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..600,50&family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;
---bg:#0f1013;--ink:#f2f1ec;--soft:#9298a3;--rule:#262930;
+--bg:#0f1024;--ink:#f2f1ec;--soft:#9298a3;--rule:#25273f;
 --c:#00a8e0;--m:#e8288f;--y:#f5c800;--k:#7486ff;--a:var(--c);
 --serif:"Fraunces",Georgia,serif;--sans:"Hanken Grotesk",system-ui,sans-serif;
 --ease:cubic-bezier(.2,.7,.1,1);--pad:clamp(20px,7vw,112px);--in:clamp(20px,3vw,40px)}
 body[data-a=c]{--a:var(--c)}body[data-a=m]{--a:var(--m)}body[data-a=y]{--a:var(--y)}body[data-a=k]{--a:var(--k)}
 *{box-sizing:border-box;min-width:0}
 h1,h2,h3,summary b,.mail{font-variation-settings:"SOFT" 50}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+/* Dec 20, Adam: dark indigo, a very muted radial lift toward the upper right. Fixed layer so it holds while scrolling, phones included. */
+html{background:var(--bg)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 130% 100% at 100% 0%,#1a1c3a 0%,#14152e 45%,var(--bg) 100%)}
+body{margin:0;background:transparent;color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.22em}
 :focus-visible{outline:2px solid var(--a);outline-offset:3px}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
@@ -39,6 +42,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 
 .hl{padding:clamp(56px,11vh,128px) 0 clamp(34px,6vh,60px);font-size:clamp(34px,5vw,62px)}
 .hl h1{font:500 1em/1.1 var(--serif);letter-spacing:-.015em;max-width:15em;margin:0;min-height:2.24em}
+/* Dec 20, Adam: headline pressed into the page, like a blind deboss. Dec 20 later: deeper, per Adam ("more sunken"). */
+.hl h1{color:#d3cec5}
 
 /* The open tab's color takes the line from the tab bar down through the work. */
 .work{position:relative}
@@ -88,7 +93,9 @@ details[open] summary b{color:var(--a)}
 /* About */
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);padding:clamp(28px,4vw,44px) 0 48px}
 .about p{margin:0 0 1em;max-width:34em}
-.portrait{display:block;width:112px;height:112px;margin:0 0 24px;border:1px solid var(--rule)}
+.portrait{display:block;width:112px;height:112px;margin:0 0 24px;border-radius:50%;border:1px solid var(--rule);object-fit:cover}
+.toolbox{margin-top:32px;padding-top:20px;border-top:1px solid var(--rule)}
+.toolbox .sc{margin:0 0 8px}
 .tools{color:var(--soft);font-size:15px}
 .jobs{list-style:none;margin:0;padding:0}
 .jobs li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:14px;padding:16px 0;border-top:1px solid var(--rule)}
@@ -135,8 +142,8 @@ details[open] summary b{color:var(--a)}
 <div class="work">
 <div class="tabbar"><nav class="tabs" aria-label="Work"><a href="#print">Print</a><a href="#brand">Brand</a><a href="#digital">Web and app</a><a href="#about">About</a></nav><span class="run" aria-hidden="true"></span></div>
 <section class="panel" id="print" data-ink="c" data-head="Covers and catalogs, built to look right and print right." aria-label="Print"><h2 class="nojs-only">Print</h2><ul class="rows"><li id="shocking-verbs"><details>
-<summary><b>Shocking Verbs, Lawless Nouns</b><em>Anthology cover, 2021</em><span class="ar" aria-hidden="true">&#8594;</span></summary>
-<div class="body"><div class="words"><p>Front, spine and back for a short story anthology, set up for print.</p><dl class="facts"><div><dt class="sc">Kind</dt><dd>Anthology cover, 2021</dd></div><div><dt class="sc">Year</dt><dd>2021</dd></div></dl></div>
+<summary><b>Shocking Verbs, Lawless Nouns</b><em>Anthology cover, published 2021</em><span class="ar" aria-hidden="true">&#8594;</span></summary>
+<div class="body"><div class="words"><p>Front, spine and back for a short story anthology, set up for print.</p><dl class="facts"><div><dt class="sc">Kind</dt><dd>Anthology cover, published 2021</dd></div><div><dt class="sc">Year</dt><dd>Published 2021</dd></div></dl></div>
 <figure><button class="stage" type="button" aria-label="Next picture of Shocking Verbs, Lawless Nouns"><img src="images/shocking-verbs-front.jpg?v=ad8745c3" alt="Front cover: a dark river valley under bold title type" data-cap="Front cover: a dark river valley under bold title type" loading="lazy" class="on"><img src="images/shocking-verbs-wrap.jpg?v=eb84cfc6" alt="Full wrap: back, spine and front" data-cap="Full wrap: back, spine and front" loading="lazy"></button><div class="pager" role="group" aria-label="Pictures"><button type="button" aria-current="true" aria-label="Picture 1 of 2">01</button><button type="button" aria-current="false" aria-label="Picture 2 of 2">02</button></div><figcaption class="cap">Front cover: a dark river valley under bold title type</figcaption></figure></div>
 </details></li><li id="lady-in-white"><details>
 <summary><b>Lady in White</b><em>Anthology cover</em><span class="ar" aria-hidden="true">&#8594;</span></summary>
@@ -166,10 +173,6 @@ details[open] summary b{color:var(--a)}
 <summary><b>Chava Juice</b><em>Logo and poster</em><span class="ar" aria-hidden="true">&#8594;</span></summary>
 <div class="body"><div class="words"><p>Logo and an in-store poster for a juice bar.</p><dl class="facts"><div><dt class="sc">Kind</dt><dd>Logo and poster</dd></div></dl></div>
 <figure><button class="stage" type="button" aria-label="Next picture of Chava Juice"><img src="images/chava-logo.jpg?v=76cec2b3" alt="Chava Juice logo" data-cap="Chava Juice logo" loading="lazy" class="on"><img src="images/chava-poster.jpg?v=05a15372" alt="Chava Juice poster, shown in a mall mockup" data-cap="Chava Juice poster, shown in a mall mockup" loading="lazy"></button><div class="pager" role="group" aria-label="Pictures"><button type="button" aria-current="true" aria-label="Picture 1 of 2">01</button><button type="button" aria-current="false" aria-label="Picture 2 of 2">02</button></div><figcaption class="cap">Chava Juice logo</figcaption></figure></div>
-</details></li><li id="church-boys"><details>
-<summary><b>Church Boys</b><em>Artwork</em><span class="ar" aria-hidden="true">&#8594;</span></summary>
-<div class="body"><div class="words"><p>Artwork.</p><dl class="facts"><div><dt class="sc">Kind</dt><dd>Artwork</dd></div></dl></div>
-<figure><div class="stage"><img src="images/church-boys.jpg?v=85d49f8d" alt="Church Boys artwork" data-cap="Church Boys artwork" loading="lazy" class="on"></div><figcaption class="cap">Church Boys artwork</figcaption></figure></div>
 </details></li></ul></section><section class="panel" id="digital" data-ink="y" data-head="Screens laid out with the same care as a printed page." aria-label="Web and app"><h2 class="nojs-only">Web and app</h2><ul class="rows"><li id="trail-on"><details>
 <summary><b>Trail On</b><em>Mobile app concept, 2018</em><span class="ar" aria-hidden="true">&#8594;</span></summary>
 <div class="body"><div class="words"><p>A park app concept built on user interviews: find a park nearby, chat with people there, and log your activity.</p><dl class="facts"><div><dt class="sc">Kind</dt><dd>Mobile app concept, 2018</dd></div><div><dt class="sc">Year</dt><dd>2018</dd></div></dl></div>
@@ -180,14 +183,16 @@ details[open] summary b{color:var(--a)}
 <figure><button class="stage" type="button" aria-label="Next picture of Design Museum Foundation"><img src="images/design-museum-home.jpg?v=d34b6420" alt="Design Museum Foundation home page redesign" data-cap="Design Museum Foundation home page redesign" loading="lazy" class="on"><img src="images/design-museum-about.jpg?v=9695f2f2" alt="Design Museum Foundation about page" data-cap="Design Museum Foundation about page" loading="lazy"><img src="images/design-museum-events.jpg?v=8a1af654" alt="Design Museum Foundation events page" data-cap="Design Museum Foundation events page" loading="lazy"><img src="images/design-museum-blog.jpg?v=6bdbd93c" alt="Design Museum Foundation blog page" data-cap="Design Museum Foundation blog page" loading="lazy"></button><div class="pager" role="group" aria-label="Pictures"><button type="button" aria-current="true" aria-label="Picture 1 of 4">01</button><button type="button" aria-current="false" aria-label="Picture 2 of 4">02</button><button type="button" aria-current="false" aria-label="Picture 3 of 4">03</button><button type="button" aria-current="false" aria-label="Picture 4 of 4">04</button></div><figcaption class="cap">Design Museum Foundation home page redesign</figcaption></figure></div>
 </details></li><li id="cleancrew"><details>
 <summary><b>CleanCrew</b><em>Mobile app concept, 2018</em><span class="ar" aria-hidden="true">&#8594;</span></summary>
-<div class="body"><div class="words"><p>An app concept for organizing neighborhood litter cleanups.</p><dl class="facts"><div><dt class="sc">Kind</dt><dd>Mobile app concept, 2018</dd></div><div><dt class="sc">Year</dt><dd>2018</dd></div></dl></div>
-<figure><button class="stage" type="button" aria-label="Next picture of CleanCrew"><img src="images/cleancrew-title.jpg?v=a6db70aa" alt="CleanCrew mobile app concept, title board" data-cap="CleanCrew mobile app concept, title board" loading="lazy" class="on"><img src="images/cleancrew-map.jpg?v=75159148" alt="CleanCrew map view for tagging litter" data-cap="CleanCrew map view for tagging litter" loading="lazy"></button><div class="pager" role="group" aria-label="Pictures"><button type="button" aria-current="true" aria-label="Picture 1 of 2">01</button><button type="button" aria-current="false" aria-label="Picture 2 of 2">02</button></div><figcaption class="cap">CleanCrew mobile app concept, title board</figcaption></figure></div>
-</details></li></ul></section><section class="panel" id="about" data-ink="k" data-head="I check the file before anyone else has to." aria-label="About"><h2 class="nojs-only">About</h2><div class="about"><div><img class="portrait" src="images/adam-bw.jpg?v=200aad6f" alt="Adam Allingham" width="112" height="112"><p>I’m a graphic designer with a background in book cover design, layout and commercial print. As the sole in-house designer at Montco Advertising Specialties, I refined client artwork, prepared designs for print and matched critical colors. Before that, at Reed Technology, I cleaned up patent drawings and made the representative figure for each patent's front page.</p>
-<p class="tools">Illustrator, InDesign, Photoshop, Acrobat preflight, vector redraws, color separation, spot and process color, bleed and trim, customer proofs, file cleanup.</p><div class="contact" id="contact"><p class="sc">Contact</p><p>Open to full-time, part-time, contract and remote production art and design work.</p><p class="mail"><a href="mailto:aallingham64@gmail.com">aallingham64@gmail.com</a></p></div></div><div><ul class="jobs">
+<div class="body"><div class="words"><p>An app concept for organizing neighborhood litter cleanups: report litter, map it, earn points with local businesses.</p><dl class="facts"><div><dt class="sc">Kind</dt><dd>Mobile app concept, 2018</dd></div><div><dt class="sc">Year</dt><dd>2018</dd></div></dl></div>
+<figure><button class="stage" type="button" aria-label="Next picture of CleanCrew"><img src="images/cleancrew-title.jpg?v=a6db70aa" alt="CleanCrew mobile app concept, title board" data-cap="CleanCrew mobile app concept, title board" loading="lazy" class="on"><img src="images/cleancrew-home.jpg?v=4511be9b" alt="CleanCrew home screen with reported litter cards" data-cap="CleanCrew home screen with reported litter cards" loading="lazy"><img src="images/cleancrew-map.jpg?v=75159148" alt="CleanCrew map view for tagging litter" data-cap="CleanCrew map view for tagging litter" loading="lazy"><img src="images/cleancrew-profile.jpg?v=91d11ea0" alt="CleanCrew profile and points shop screens" data-cap="CleanCrew profile and points shop screens" loading="lazy"><img src="images/cleancrew-desktop.jpg?v=5cdbd30e" alt="CleanCrew desktop app on a laptop" data-cap="CleanCrew desktop app on a laptop" loading="lazy"><img src="images/cleancrew-screens-1.jpg?v=7e4af9ae" alt="CleanCrew screen set: welcome, sign up, log in, home, profile, chat and map" data-cap="CleanCrew screen set: welcome, sign up, log in, home, profile, chat and map" loading="lazy"><img src="images/cleancrew-screens-2.jpg?v=88879768" alt="CleanCrew screen set: map views, profile, points shop and before and after photos" data-cap="CleanCrew screen set: map views, profile, points shop and before and after photos" loading="lazy"><img src="images/cleancrew-colors.jpg?v=2c2c486e" alt="CleanCrew colors, typography and icons" data-cap="CleanCrew colors, typography and icons" loading="lazy"></button><div class="pager" role="group" aria-label="Pictures"><button type="button" aria-current="true" aria-label="Picture 1 of 8">01</button><button type="button" aria-current="false" aria-label="Picture 2 of 8">02</button><button type="button" aria-current="false" aria-label="Picture 3 of 8">03</button><button type="button" aria-current="false" aria-label="Picture 4 of 8">04</button><button type="button" aria-current="false" aria-label="Picture 5 of 8">05</button><button type="button" aria-current="false" aria-label="Picture 6 of 8">06</button><button type="button" aria-current="false" aria-label="Picture 7 of 8">07</button><button type="button" aria-current="false" aria-label="Picture 8 of 8">08</button></div><figcaption class="cap">CleanCrew mobile app concept, title board</figcaption></figure></div>
+</details></li></ul></section><section class="panel" id="about" data-ink="k" data-head="I check the file before anyone else has to." aria-label="About"><h2 class="nojs-only">About</h2><div class="about"><div><img class="portrait" src="images/adam-bw.jpg?v=200aad6f" alt="Adam Allingham" width="112" height="112"><p>I’m a graphic designer with a background in book cover design, layout and commercial print. As the sole in-house designer at Montco Advertising Specialties, I refined client artwork, prepared designs for print and matched critical colors. Before that, at Reed Technology, I processed and cleaned up digital copies of patent documents and prepared the front-page drawing for each one.</p>
+<p>I’m also an AI enthusiast. I use AI coding tools regularly to build my own software, from budgeting tools to Argos, a system for managing and overseeing AI agents.</p>
+<div class="contact" id="contact"><p class="sc">Contact</p><p>Open to full-time, part-time, contract and remote production art and design work.</p><p class="mail"><a href="mailto:aallingham64@gmail.com">aallingham64@gmail.com</a></p></div></div><div><ul class="jobs">
+    <li><span>2018 to now</span><div><h3>Homemaker</h3><p>Raising my son at home, a time I’m grateful for, while keeping up freelance design through 2021.</p></div></li>
     <li><span>2011 to 2021</span><div><h3>Freelance graphic designer</h3><p>Book covers, branding and print pieces for independent clients.</p></div></li>
     <li><span>2014 to 2017</span><div><h3>Production artist and graphic designer, Montco Advertising Specialties</h3><p>Took over the art department two weeks after hire and was its sole artist for nearly three years, preparing and proofing all client artwork. Calibrated the Canon production press twice daily and matched color on jobs that called for it.</p></div></li>
-    <li><span>2003 to 2013</span><div><h3>Digital asset technician, Reed Technology</h3><p>Cleaned up patent drawings, made the representative figure for each patent's front page, and drew chemical structures for patent filings.</p></div></li>
-  </ul></div></div></section>
+    <li><span>2003 to 2013</span><div><h3>Digital asset technician, Reed Technology</h3><p>Processed and cleaned up digital copies of patent documents, prepared each patent's front-page drawing, and drew chemical structures for patent filings.</p></div></li>
+  </ul><div class="toolbox"><p class="sc">Tools</p><p class="tools">Illustrator, InDesign, Photoshop, Acrobat preflight, vector redraws, color separation, spot and process color, bleed and trim, customer proofs, file cleanup.</p></div></div></div></section>
 </div>
 <footer class="foot"><span class="dot" aria-hidden="true"></span>© 2026 Adam Allingham</footer>
 </div>
