@@ -1,289 +1,289 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="nojs">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f1013">
 <title>Adam Allingham, graphic designer</title>
 <meta name="description" content="Portfolio of Adam Allingham, graphic designer with print production experience: book covers, branding, packaging, catalogs, logos and digital design.">
-<script>document.documentElement.classList.add('js')</script>
+<script>document.documentElement.className='js'</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..600,50&family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
---paper:light-dark(#e9eae6,#171a20);--ink:light-dark(#1b2130,#e6e4dc);--soft:light-dark(#596070,#a0a5b1);
---rule:light-dark(#c3c6bf,#343a46);--spot:light-dark(#2338c8,#93a2ff);--grain:light-dark(.5,.22);
---serif:"Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;--sans:"Hanken Grotesk",system-ui,sans-serif}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;
+--bg:#0f1013;--ink:#f2f1ec;--soft:#9298a3;--rule:#262930;
+--c:#00a8e0;--m:#e8288f;--y:#f5c800;--k:#7486ff;--a:var(--c);
+--serif:"Fraunces",Georgia,serif;--sans:"Hanken Grotesk",system-ui,sans-serif;
+--ease:cubic-bezier(.2,.7,.1,1);--pad:clamp(20px,7vw,112px);--in:clamp(20px,3vw,40px)}
+body[data-a=c]{--a:var(--c)}body[data-a=m]{--a:var(--m)}body[data-a=y]{--a:var(--y)}body[data-a=k]{--a:var(--k)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:24px}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
-body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:9;opacity:var(--grain);mix-blend-mode:multiply;
-background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .1 0 0 0 0 .12 0 0 0 0 .16 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) body::before{mix-blend-mode:screen}}
-:root[data-theme=dark] body::before{mix-blend-mode:screen}
-a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.2em}
-a:focus-visible,h1:focus-visible{outline:2px solid var(--spot);outline-offset:4px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
-h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;font-optical-sizing:auto}
+h1,h2,h3,summary b,.mail{font-variation-settings:"SOFT" 50}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.22em}
+:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.sc{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;color:var(--soft)}
 
-/* title page */
-.title{min-height:min(92vh,880px);display:grid;place-items:center;padding:clamp(28px,6vw,64px) clamp(16px,4vw,40px)}
-.trim{position:relative;width:100%;max-width:1000px;padding:clamp(48px,9vw,120px) clamp(20px,6vw,80px)}
-.trim i{position:absolute;width:28px;height:28px}
-.trim i::before,.trim i::after{content:"";position:absolute;background:var(--ink)}
-.trim i::before{width:22px;height:1px}.trim i::after{width:1px;height:22px}
-.trim .tl{top:0;left:0}.trim .tl::before{top:0;right:28px}.trim .tl::after{bottom:28px;left:0}
-.trim .tr{top:0;right:0}.trim .tr::before{top:0;left:28px}.trim .tr::after{bottom:28px;right:0}
-.trim .bl{bottom:0;left:0}.trim .bl::before{bottom:0;right:28px}.trim .bl::after{top:28px;left:0}
-.trim .br{bottom:0;right:0}.trim .br::before{bottom:0;left:28px}.trim .br::after{top:28px;right:0}
-.reg{position:absolute;top:-34px;left:50%;width:22px;height:22px;margin-left:-11px;color:var(--spot)}
-.name{font-size:clamp(64px,14.5vw,176px);line-height:.9;letter-spacing:-.015em;font-weight:500;font-variation-settings:"opsz" 96}
-.name span{display:block}
-.name span+span{padding-left:.42em}
-.role{font-family:var(--serif);font-style:italic;font-size:clamp(20px,2.6vw,30px);line-height:1.25;margin:clamp(24px,4vw,44px) 0 0 .1em}
-.intro{max-width:34em;color:var(--soft);margin:18px 0 0 .15em}
-.go{display:inline-block;margin:26px 0 0 .15em;font-weight:500}
+/* One line runs down the left side. It starts at the name and ends at the footer. */
+.flow{position:relative;margin-left:var(--pad);margin-right:var(--pad);padding-left:var(--in)}
+.flow::before{content:"";position:absolute;left:0;top:calc(clamp(28px,4vw,48px) + 12px);bottom:44px;width:1px;background:var(--rule)}
+.dot{position:absolute;left:-3px;width:7px;height:7px;background:var(--a);transition:background .4s}
 
-/* contents */
-section{padding:clamp(56px,9vw,104px) 0;border-top:1px solid var(--rule)}
-section>.wrap>h2{font-size:clamp(32px,4.4vw,48px);line-height:1.05;margin-bottom:clamp(28px,4vw,48px)}
-.toc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,5vw,64px) clamp(32px,6vw,88px)}
-.toc h3{font-style:italic;font-size:22px;margin-bottom:10px}
-.toc ul{list-style:none;margin:0;padding:0}
-.toc a{display:flex;align-items:baseline;gap:10px;padding:9px 0;text-decoration:none}
-.toc a b{font-weight:500}
-.toc a em{font-style:normal;color:var(--soft);font-size:14px;text-align:right}
-.toc a .dots{flex:1;border-bottom:1px dotted var(--rule);transform:translateY(-4px);min-width:20px}
-.toc a:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+.mast{display:flex;align-items:baseline;gap:16px;padding-top:clamp(28px,4vw,48px)}
+.mast .dot{top:clamp(28px,4vw,48px);margin-top:8px}
+.mast .me{margin-right:auto;line-height:1.35}
+.mast .me b{display:block;font-weight:500;font-size:16px}
+.mast .me span{color:var(--soft);font-size:15px}
+.mast>a{color:var(--soft);font-size:15px;text-decoration:none}.mast>a:hover{color:var(--ink)}
 
-/* about and the rest */
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,5vw,72px)}
-.two p{margin:0 0 1em;max-width:36em}
+.hl{padding:clamp(56px,11vh,128px) 0 clamp(34px,6vh,60px);font-size:clamp(34px,5vw,62px)}
+.hl h1{font:500 1em/1.1 var(--serif);letter-spacing:-.015em;max-width:15em;margin:0;min-height:2.24em}
+
+/* The open tab's color takes the line from the tab bar down through the work. */
+.work{position:relative}
+.work::before{content:"";position:absolute;left:calc(-1 * var(--in));top:0;bottom:0;width:1px;background:var(--a);transform-origin:top}
+.tabbar{position:relative}
+.tabs{position:relative;display:flex;gap:clamp(20px,3vw,40px);padding-bottom:14px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{color:var(--soft);text-decoration:none;white-space:nowrap}
+.tabs a:hover,.tabs a[aria-current=true]{color:var(--ink)}
+.run{position:absolute;left:calc(-1 * var(--in));bottom:0;height:1px;width:0;background:var(--a);transition:width .45s var(--ease)}
+.nojs .run{display:none}
+
+.js .panel{display:none}.js .panel.on{display:block}
+.nojs .panel>h2{margin:40px 0 8px;font:500 26px var(--serif)}
+.rows{list-style:none;margin:0;padding:0}
+.rows>li{position:relative;border-bottom:1px solid var(--rule)}
+.rows>li::before{content:"";position:absolute;left:calc(-1 * var(--in));top:31px;width:calc(var(--in) - 10px);height:1px;background:var(--a);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.rows>li:hover::before,.rows>li:has(details[open])::before{transform:none}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto 20px;gap:20px;align-items:baseline;padding:18px 0}
+summary::-webkit-details-marker{display:none}
+summary b{font:500 clamp(19px,1.9vw,22px)/1.25 var(--serif);transition:color .3s}
+summary em{font-style:normal;color:var(--soft);font-size:15px}
+.ar{color:var(--soft);font-size:17px;line-height:1;justify-self:end;transition:transform .35s var(--ease),color .3s}
+summary:hover .ar,details[open] .ar{color:var(--a)}
+details[open] .ar{transform:rotate(90deg)}
+details[open] summary b{color:var(--a)}
+
+/* An open project reads top to bottom: the words, then one picture at a time. */
+.body{padding:4px 0 44px}
+.words{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-bottom:28px}
+.body figure{margin:0}
+.stage{display:block;width:100%;height:clamp(300px,64vh,620px);position:relative}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:left top}
+.js .stage img:not(.on){display:none}
+.pager{display:flex;align-items:center;gap:18px;margin-top:16px;font-variant-numeric:tabular-nums}
+.pager button{color:var(--soft);font-size:14px;padding:2px 0;border-bottom:1px solid transparent}
+.pager button:hover{color:var(--ink)}
+.pager button[aria-current=true]{color:var(--ink);border-color:var(--a)}
+.cap{margin:10px 0 0;color:var(--soft);font-size:14px;max-width:34em}
+.words p{margin:0;max-width:30em}
+.facts{margin:0}
+.facts div:first-child{border-top:0;padding-top:2px}
+.facts div{display:grid;grid-template-columns:6em minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--rule)}
+.facts dd{margin:0}
+.nojs .pager{display:none}.nojs .stage{height:auto}.nojs .stage img{position:static;height:auto;max-height:70vh;margin-bottom:16px}
+
+/* About */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);padding:clamp(28px,4vw,44px) 0 48px}
+.about p{margin:0 0 1em;max-width:34em}
 .tools{color:var(--soft);font-size:15px}
 .jobs{list-style:none;margin:0;padding:0}
-.jobs li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:16px;padding:18px 0;border-top:1px solid var(--rule)}
+.jobs li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:14px;padding:16px 0;border-top:1px solid var(--rule)}
 .jobs li:first-child{border-top:0;padding-top:0}
-.jobs span{color:var(--soft);font-variant-numeric:tabular-nums;font-size:15px;padding-top:3px}
-.jobs h3{font-size:21px;line-height:1.3}
+.jobs span{color:var(--soft);font-variant-numeric:tabular-nums;font-size:15px;padding-top:2px}
+.jobs h3{font:500 19px/1.3 var(--serif);margin:0}
 .jobs p{margin:4px 0 0;color:var(--soft);font-size:15px}
-.mail{font-family:var(--serif);font-size:clamp(24px,3.6vw,40px);line-height:1.2;overflow-wrap:anywhere}
-footer{padding:28px 0 40px;color:var(--soft);font-size:14px;border-top:1px solid var(--rule)}
+.contact{margin-top:40px;padding-top:24px;border-top:1px solid var(--a)}
+.mail{font:500 clamp(24px,3.2vw,38px)/1.2 var(--serif);overflow-wrap:anywhere;margin:6px 0 0}
+.mail a{text-decoration-color:var(--a)}
 
-/* a piece */
-.bar{display:flex;justify-content:space-between;gap:16px;padding:22px 0;font-size:15px}
-.bar a{text-decoration:none}.bar a:hover{text-decoration:underline}
-.bar .who{font-family:var(--serif);font-size:19px}
-.piece header{padding:clamp(40px,8vw,96px) 0 clamp(28px,4vw,48px)}
-.piece h1{font-size:clamp(40px,6.5vw,80px);line-height:1.02;letter-spacing:-.01em;max-width:14em}
-.piece .kind{font-family:var(--serif);font-style:italic;font-size:20px;margin:14px 0 0}
-.piece .about{color:var(--soft);max-width:34em;margin:12px 0 0}
-.plates{display:grid;gap:clamp(28px,5vw,56px);justify-items:center;padding-bottom:clamp(40px,7vw,88px)}
-.plates figure{margin:0;width:100%;display:grid;justify-items:center}
-.plates img{display:block;max-width:100%;height:auto;max-height:86vh;box-shadow:0 1px 2px rgba(20,24,34,.18),0 10px 30px -12px rgba(20,24,34,.28)}
-.plates figcaption{margin-top:12px;font-size:14px;color:var(--soft);text-align:center}
-.next{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;border-top:1px solid var(--rule);padding:26px 0 48px}
-.next a{text-decoration:none;display:grid;gap:2px}
-.next a span{font-size:14px;color:var(--soft)}
-.next a b{font-family:var(--serif);font-weight:500;font-size:22px}
-.next a:last-child{text-align:right;margin-left:auto}
-.next a:hover b{text-decoration:underline;text-decoration-thickness:1px}
+/* The footer dot sits on the side line, not on the text. */
+.foot{padding:40px 0 34px;color:var(--soft);font-size:14px}
+.foot .dot{bottom:41px}
 
-.js [data-view]{display:none}.js [data-view].on{display:block}
-@media(max-width:760px){.toc,.two{grid-template-columns:minmax(0,1fr)}.jobs li{grid-template-columns:minmax(0,1fr);gap:2px}}
-@media(max-width:520px){.toc a{flex-wrap:wrap;gap:0 8px}.toc a .dots{display:none}.toc a em{width:100%;text-align:left}.name span+span{padding-left:0}}
-@media(prefers-reduced-motion:no-preference){.on .plates img{animation:in .5s ease-out both}}
-@keyframes in{from{opacity:0}to{opacity:1}}
-</style>
+@media(prefers-reduced-motion:no-preference){
+  .js .work.draw::before{animation:draw .6s var(--ease) both}
+  .js .hl h1{transition:opacity .25s}.js .hl h1.out{opacity:0}
+  .js details[open] .body{animation:rise .4s var(--ease) both}
+  .js .stage img.on{animation:fade .35s both}
+}
+@media(prefers-reduced-motion:reduce){.run,.dot,.rows>li::before,.ar,summary b{transition:none}}
+@keyframes draw{from{transform:scaleY(0)}to{transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+
+@media(max-width:760px){
+  summary{grid-template-columns:minmax(0,1fr) 16px;gap:2px 12px}
+  summary em{grid-row:2}.ar{grid-row:1/3;grid-column:2;align-self:center}
+  .words,.about{grid-template-columns:minmax(0,1fr)}
+  .stage{height:auto}.stage img{position:static;height:auto;max-height:68vh}
+  .jobs li{grid-template-columns:minmax(0,1fr);gap:2px}
+  .mast>a{display:none}
+}
+.js .nojs-only{display:none}</style>
 </head>
-<body>
-<main id="home" data-view="home">
-<header class="title" id="top">
-  <div class="trim">
-    <i class="tl"></i><i class="tr"></i><i class="bl"></i><i class="br"></i><svg class="reg" viewBox="0 0 22 22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1"><circle cx="11" cy="11" r="6"/><circle cx="11" cy="11" r="2.6" fill="currentColor" stroke="none"/><path d="M11 0v22M0 11h22"/></svg>
-    <h1 class="name"><span>Adam</span><span>Allingham</span></h1>
-    <p class="role">Graphic designer with print production experience</p>
-    <p class="intro">I design book covers, branding, packaging and digital projects, with a background in print production and technical illustration.</p>
-    <a class="go" href="#work">See the work</a>
-  </div>
+<body data-a="c">
+<div class="flow">
+<header class="mast"><span class="dot" aria-hidden="true"></span>
+  <div class="me"><b>Adam Allingham</b><span>Graphic designer with print production experience</span></div>
+  <a href="#contact">Contact</a>
 </header>
-
-<section id="work"><div class="wrap">
-  <h2>Work</h2>
-  <div class="toc"><div><h3>Book covers</h3><ul><li><a href="#shocking-verbs"><b>Shocking Verbs, Lawless Nouns</b><span class="dots" aria-hidden="true"></span><em>Anthology cover, 2021</em></a></li><li><a href="#lady-in-white"><b>Lady in White</b><span class="dots" aria-hidden="true"></span><em>Anthology cover</em></a></li><li><a href="#lost-colony"><b>The Lost Colony of Roanoke</b><span class="dots" aria-hidden="true"></span><em>Anthology cover</em></a></li><li><a href="#letter-men"><b>The Letter Men</b><span class="dots" aria-hidden="true"></span><em>Memoir cover</em></a></li></ul></div><div><h3>Branding and packaging</h3><ul><li><a href="#adalyn"><b>Adalyn</b><span class="dots" aria-hidden="true"></span><em>Toy brand and packaging</em></a></li><li><a href="#chava-juice"><b>Chava Juice</b><span class="dots" aria-hidden="true"></span><em>Logo and poster</em></a></li></ul></div><div><h3>Catalog covers</h3><ul><li><a href="#montco-metal"><b>Montco Metal 2016</b><span class="dots" aria-hidden="true"></span><em>Catalog covers, Montco Advertising Specialties</em></a></li><li><a href="#product-showcase"><b>2017 Digital Product Showcase</b><span class="dots" aria-hidden="true"></span><em>Catalog cover, Montco Advertising Specialties</em></a></li></ul></div><div><h3>Logos and graphics</h3><ul><li><a href="#syncsite"><b>Syncsite</b><span class="dots" aria-hidden="true"></span><em>Logo, shown on a coaster mockup</em></a></li><li><a href="#grumpy-monster"><b>Grumpy Monster</b><span class="dots" aria-hidden="true"></span><em>Character logo</em></a></li><li><a href="#dynamo-brigsby"><b>Dynamo Brigsby</b><span class="dots" aria-hidden="true"></span><em>Logo studies</em></a></li><li><a href="#pic-a-lilli"><b>Pic-A-Lilli Inn</b><span class="dots" aria-hidden="true"></span><em>Banner</em></a></li><li><a href="#church-boys"><b>Church Boys</b><span class="dots" aria-hidden="true"></span><em>Artwork</em></a></li></ul></div><div><h3>Digital</h3><ul><li><a href="#cleancrew"><b>CleanCrew</b><span class="dots" aria-hidden="true"></span><em>Mobile app concept, 2018</em></a></li><li><a href="#design-museum"><b>Design Museum Foundation</b><span class="dots" aria-hidden="true"></span><em>Website home page redesign</em></a></li></ul></div></div>
-</div></section>
-
-<section id="about"><div class="wrap two">
-  <h2>About</h2>
-  <div>
-    <p>I’m a graphic designer with a background in book cover design, layout and commercial print. As the sole in-house designer at Montco Advertising Specialties, I refined client artwork, prepared designs for print and matched critical colors. My background in digital imaging at Reed Technology also informs my approach to visual clarity, composition and the details that shape a finished design.</p>
-    <p class="tools">Illustrator, InDesign, Photoshop, Acrobat preflight, vector redraws, color separation, spot and process color, bleed and trim, customer proofs, file cleanup.</p>
-  </div>
-</div></section>
-
-<section id="experience"><div class="wrap two">
-  <h2>Experience</h2>
-  <ul class="jobs">
+<div class="hl"><h1 aria-live="polite">Covers and catalogs, built to look right and print right.</h1></div>
+<div class="work">
+<div class="tabbar"><nav class="tabs" aria-label="Work"><a href="#print">Print</a><a href="#brand">Brand</a><a href="#digital">Web and app</a><a href="#about">About</a></nav><span class="run" aria-hidden="true"></span></div>
+<section class="panel" id="print" data-ink="c" data-head="Covers and catalogs, built to look right and print right." aria-label="Print"><h2 class="nojs-only">Print</h2><ul class="rows"><li id="shocking-verbs"><details>
+<summary><b>Shocking Verbs, Lawless Nouns</b><em>Anthology cover, 2021</em><span class="ar" aria-hidden="true">&#8594;</span></summary>
+<div class="body"><div class="words"><p>Front, spine and back for a short story anthology, set up for print.</p><dl class="facts"><div><dt class="sc">Kind</dt><dd>Anthology cover, 2021</dd></div><div><dt class="sc">Year</dt><dd>2021</dd></div></dl></div>
+<figure><button class="stage" type="button" aria-label="Next picture of Shocking Verbs, Lawless Nouns"><img src="images/shocking-verbs-front.jpg?v=ad8745c3" alt="Front cover: a dark river valley under bold title type" data-cap="Front cover: a dark river valley under bold title type" loading="lazy" class="on"><img src="images/shocking-verbs-wrap.jpg?v=eb84cfc6" alt="Full wrap: back, spine and front" data-cap="Full wrap: back, spine and front" loading="lazy"></button><div class="pager" role="group" aria-label="Pictures"><button type="button" aria-current="true" aria-label="Picture 1 of 2">01</button><button type="button" aria-current="false" aria-label="Picture 2 of 2">02</button></div><figcaption class="cap">Front cover: a dark river valley under bold title type</figcaption></figure></div>
+</details></li><li id="lady-in-white"><details>
+<summary><b>Lady in White</b><em>Anthology cover</em><span class="ar" aria-hidden="true">&#8594;</span></summary>
+<div class="body"><div class="words"><p>Front, spine and back for a five-author anthology about a ghostly hitchhiker.</p><dl class="facts"><div><dt class="sc">Kind</dt><dd>Anthology cover</dd></div></dl></div>
+<figure><button class="stage" type="button" aria-label="Next picture of Lady in White"><img src="images/lady-in-white-front.jpg?v=d9bacc20" alt="Front cover: a woman in white on a rain-soaked painted street" data-cap="Front cover: a woman in white on a rain-soaked painted street" loading="lazy" class="on"><img src="images/lady-in-white-wrap.jpg?v=fc1eae0f" alt="Full wrap: back, spine and front" data-cap="Full wrap: back, spine and front" loading="lazy"></button><div class="pager" role="group" aria-label="Pictures"><button type="button" aria-current="true" aria-label="Picture 1 of 2">01</button><button type="button" aria-current="false" aria-label="Picture 2 of 2">02</button></div><figcaption class="cap">Front cover: a woman in white on a rain-soaked painted street</figcaption></figure></div>
+</details></li><li id="lost-colony"><details>
+<summary><b>The Lost Colony of Roanoke</b><em>Anthology cover</em><span class="ar" aria-hidden="true">&#8594;</span></summary>
+<div class="body"><div class="words"><p>Front, spine and back for a four-author anthology, built around a watercolor forest.</p><dl class="facts"><div><dt class="sc">Kind</dt><dd>Anthology cover</dd></div></dl></div>
+<figure><button class="stage" type="button" aria-label="Next picture of The Lost Colony of Roanoke"><img src="images/lost-colony-front.jpg?v=7de85240" alt="Front cover: title in a dark band across a watercolor forest" data-cap="Front cover: title in a dark band across a watercolor forest" loading="lazy" class="on"><img src="images/lost-colony-wrap.jpg?v=a80c638e" alt="Full wrap: back, spine and front" data-cap="Full wrap: back, spine and front" loading="lazy"></button><div class="pager" role="group" aria-label="Pictures"><button type="button" aria-current="true" aria-label="Picture 1 of 2">01</button><button type="button" aria-current="false" aria-label="Picture 2 of 2">02</button></div><figcaption class="cap">Front cover: title in a dark band across a watercolor forest</figcaption></figure></div>
+</details></li><li id="letter-men"><details>
+<summary><b>The Letter Men</b><em>Memoir cover</em><span class="ar" aria-hidden="true">&#8594;</span></summary>
+<div class="body"><div class="words"><p>Front, spine and back for a memoir from the Pearl S. Buck Writing Center Press.</p><dl class="facts"><div><dt class="sc">Kind</dt><dd>Memoir cover</dd></div></dl></div>
+<figure><button class="stage" type="button" aria-label="Next picture of The Letter Men"><img src="images/letter-men-front.jpg?v=181b3377" alt="Front cover: nine silhouettes above the title, a torn letter below" data-cap="Front cover: nine silhouettes above the title, a torn letter below" loading="lazy" class="on"><img src="images/letter-men-wrap.jpg?v=166a92ac" alt="Full wrap: back, spine and front" data-cap="Full wrap: back, spine and front" loading="lazy"></button><div class="pager" role="group" aria-label="Pictures"><button type="button" aria-current="true" aria-label="Picture 1 of 2">01</button><button type="button" aria-current="false" aria-label="Picture 2 of 2">02</button></div><figcaption class="cap">Front cover: nine silhouettes above the title, a torn letter below</figcaption></figure></div>
+</details></li><li id="montco-metal"><details>
+<summary><b>Montco Metal 2016</b><em>Catalog covers, Montco Advertising Specialties</em><span class="ar" aria-hidden="true">&#8594;</span></summary>
+<div class="body"><div class="words"><p>Front and back covers for the 2016 metal products catalog.</p><dl class="facts"><div><dt class="sc">Kind</dt><dd>Catalog covers, Montco Advertising Specialties</dd></div><div><dt class="sc">Year</dt><dd>2016</dd></div></dl></div>
+<figure><button class="stage" type="button" aria-label="Next picture of Montco Metal 2016"><img src="images/montco-metal-front.jpg?v=a62582a5" alt="Montco Metal 2016 catalog front cover" data-cap="Montco Metal 2016 catalog front cover" loading="lazy" class="on"><img src="images/montco-metal-back.jpg?v=ba58beb9" alt="Montco Metal 2016 catalog back cover" data-cap="Montco Metal 2016 catalog back cover" loading="lazy"></button><div class="pager" role="group" aria-label="Pictures"><button type="button" aria-current="true" aria-label="Picture 1 of 2">01</button><button type="button" aria-current="false" aria-label="Picture 2 of 2">02</button></div><figcaption class="cap">Montco Metal 2016 catalog front cover</figcaption></figure></div>
+</details></li><li id="product-showcase"><details>
+<summary><b>2017 Digital Product Showcase</b><em>Catalog cover, Montco Advertising Specialties</em><span class="ar" aria-hidden="true">&#8594;</span></summary>
+<div class="body"><div class="words"><p>Cover for the 2017 digital product showcase catalog.</p><dl class="facts"><div><dt class="sc">Kind</dt><dd>Catalog cover, Montco Advertising Specialties</dd></div><div><dt class="sc">Year</dt><dd>2017</dd></div></dl></div>
+<figure><div class="stage"><img src="images/montco-showcase-2017.jpg?v=4338d128" alt="2017 Digital Product Showcase catalog cover" data-cap="2017 Digital Product Showcase catalog cover" loading="lazy" class="on"></div><figcaption class="cap">2017 Digital Product Showcase catalog cover</figcaption></figure></div>
+</details></li></ul></section><section class="panel" id="brand" data-ink="m" data-head="Logos and packaging that hold up from a hang tag to a poster." aria-label="Brand"><h2 class="nojs-only">Brand</h2><ul class="rows"><li id="adalyn"><details>
+<summary><b>Adalyn</b><em>Toy brand and packaging</em><span class="ar" aria-hidden="true">&#8594;</span></summary>
+<div class="body"><div class="words"><p>Logo, box, blister card, hang tag and a bus shelter ad, with spot and process color specs for print.</p><dl class="facts"><div><dt class="sc">Kind</dt><dd>Toy brand and packaging</dd></div></dl></div>
+<figure><button class="stage" type="button" aria-label="Next picture of Adalyn"><img src="images/adalyn-bus-shelter.jpg?v=e3e35366" alt="Adalyn Magic Girl ad, shown in a bus shelter mockup" data-cap="Adalyn Magic Girl ad, shown in a bus shelter mockup" loading="lazy" class="on"><img src="images/adalyn-logo.jpg?v=f7c39fa3" alt="Adalyn logo with color specs" data-cap="Adalyn logo with color specs" loading="lazy"><img src="images/adalyn-box.jpg?v=6c6c15af" alt="Adalyn Magic Girl box packaging" data-cap="Adalyn Magic Girl box packaging" loading="lazy"><img src="images/adalyn-blister.jpg?v=1d7f444e" alt="Adalyn Magic Girl blister card packaging" data-cap="Adalyn Magic Girl blister card packaging" loading="lazy"><img src="images/adalyn-hangtag.jpg?v=1c0af49c" alt="Adalyn hang tag with color specs" data-cap="Adalyn hang tag with color specs" loading="lazy"></button><div class="pager" role="group" aria-label="Pictures"><button type="button" aria-current="true" aria-label="Picture 1 of 5">01</button><button type="button" aria-current="false" aria-label="Picture 2 of 5">02</button><button type="button" aria-current="false" aria-label="Picture 3 of 5">03</button><button type="button" aria-current="false" aria-label="Picture 4 of 5">04</button><button type="button" aria-current="false" aria-label="Picture 5 of 5">05</button></div><figcaption class="cap">Adalyn Magic Girl ad, shown in a bus shelter mockup</figcaption></figure></div>
+</details></li><li id="chava-juice"><details>
+<summary><b>Chava Juice</b><em>Logo and poster</em><span class="ar" aria-hidden="true">&#8594;</span></summary>
+<div class="body"><div class="words"><p>Logo and an in-store poster for a juice bar.</p><dl class="facts"><div><dt class="sc">Kind</dt><dd>Logo and poster</dd></div></dl></div>
+<figure><button class="stage" type="button" aria-label="Next picture of Chava Juice"><img src="images/chava-logo.jpg?v=76cec2b3" alt="Chava Juice logo" data-cap="Chava Juice logo" loading="lazy" class="on"><img src="images/chava-poster.jpg?v=05a15372" alt="Chava Juice poster, shown in a mall mockup" data-cap="Chava Juice poster, shown in a mall mockup" loading="lazy"></button><div class="pager" role="group" aria-label="Pictures"><button type="button" aria-current="true" aria-label="Picture 1 of 2">01</button><button type="button" aria-current="false" aria-label="Picture 2 of 2">02</button></div><figcaption class="cap">Chava Juice logo</figcaption></figure></div>
+</details></li><li id="syncsite"><details>
+<summary><b>Syncsite</b><em>Logo, shown on a coaster mockup</em><span class="ar" aria-hidden="true">&#8594;</span></summary>
+<div class="body"><div class="words"><p>Logo, shown on a coaster mockup.</p><dl class="facts"><div><dt class="sc">Kind</dt><dd>Logo, shown on a coaster mockup</dd></div></dl></div>
+<figure><div class="stage"><img src="images/syncsite-coaster.jpg?v=8514f3dc" alt="Syncsite logo on a round coaster mockup" data-cap="Syncsite logo on a round coaster mockup" loading="lazy" class="on"></div><figcaption class="cap">Syncsite logo on a round coaster mockup</figcaption></figure></div>
+</details></li><li id="grumpy-monster"><details>
+<summary><b>Grumpy Monster</b><em>Character logo</em><span class="ar" aria-hidden="true">&#8594;</span></summary>
+<div class="body"><div class="words"><p>Character logo.</p><dl class="facts"><div><dt class="sc">Kind</dt><dd>Character logo</dd></div></dl></div>
+<figure><div class="stage"><img src="images/grumpy-monster.jpg?v=04680d02" alt="Grumpy Monster character logo" data-cap="Grumpy Monster character logo" loading="lazy" class="on"></div><figcaption class="cap">Grumpy Monster character logo</figcaption></figure></div>
+</details></li><li id="dynamo-brigsby"><details>
+<summary><b>Dynamo Brigsby</b><em>Logo studies</em><span class="ar" aria-hidden="true">&#8594;</span></summary>
+<div class="body"><div class="words"><p>Logo studies.</p><dl class="facts"><div><dt class="sc">Kind</dt><dd>Logo studies</dd></div></dl></div>
+<figure><div class="stage"><img src="images/dynamo.jpg?v=89b39ddb" alt="Five Dynamo Brigsby logo studies" data-cap="Five Dynamo Brigsby logo studies" loading="lazy" class="on"></div><figcaption class="cap">Five Dynamo Brigsby logo studies</figcaption></figure></div>
+</details></li><li id="pic-a-lilli"><details>
+<summary><b>Pic-A-Lilli Inn</b><em>Banner</em><span class="ar" aria-hidden="true">&#8594;</span></summary>
+<div class="body"><div class="words"><p>Banner.</p><dl class="facts"><div><dt class="sc">Kind</dt><dd>Banner</dd></div></dl></div>
+<figure><div class="stage"><img src="images/picalilli-banner.jpg?v=437e2535" alt="Pic-A-Lilli Inn King of the Wings banner" data-cap="Pic-A-Lilli Inn King of the Wings banner" loading="lazy" class="on"></div><figcaption class="cap">Pic-A-Lilli Inn King of the Wings banner</figcaption></figure></div>
+</details></li><li id="church-boys"><details>
+<summary><b>Church Boys</b><em>Artwork</em><span class="ar" aria-hidden="true">&#8594;</span></summary>
+<div class="body"><div class="words"><p>Artwork.</p><dl class="facts"><div><dt class="sc">Kind</dt><dd>Artwork</dd></div></dl></div>
+<figure><div class="stage"><img src="images/church-boys.jpg?v=85d49f8d" alt="Church Boys artwork" data-cap="Church Boys artwork" loading="lazy" class="on"></div><figcaption class="cap">Church Boys artwork</figcaption></figure></div>
+</details></li></ul></section><section class="panel" id="digital" data-ink="y" data-head="Screens laid out with the same care as a printed page." aria-label="Web and app"><h2 class="nojs-only">Web and app</h2><ul class="rows"><li id="cleancrew"><details>
+<summary><b>CleanCrew</b><em>Mobile app concept, 2018</em><span class="ar" aria-hidden="true">&#8594;</span></summary>
+<div class="body"><div class="words"><p>An app concept for organizing neighborhood litter cleanups.</p><dl class="facts"><div><dt class="sc">Kind</dt><dd>Mobile app concept, 2018</dd></div><div><dt class="sc">Year</dt><dd>2018</dd></div></dl></div>
+<figure><button class="stage" type="button" aria-label="Next picture of CleanCrew"><img src="images/cleancrew-title.jpg?v=a6db70aa" alt="CleanCrew mobile app concept, title board" data-cap="CleanCrew mobile app concept, title board" loading="lazy" class="on"><img src="images/cleancrew-map.jpg?v=75159148" alt="CleanCrew map view for tagging litter" data-cap="CleanCrew map view for tagging litter" loading="lazy"></button><div class="pager" role="group" aria-label="Pictures"><button type="button" aria-current="true" aria-label="Picture 1 of 2">01</button><button type="button" aria-current="false" aria-label="Picture 2 of 2">02</button></div><figcaption class="cap">CleanCrew mobile app concept, title board</figcaption></figure></div>
+</details></li><li id="design-museum"><details>
+<summary><b>Design Museum Foundation</b><em>Website home page redesign</em><span class="ar" aria-hidden="true">&#8594;</span></summary>
+<div class="body"><div class="words"><p>A home page redesign for a nomadic design museum.</p><dl class="facts"><div><dt class="sc">Kind</dt><dd>Website home page redesign</dd></div></dl></div>
+<figure><div class="stage"><img src="images/design-museum-home.jpg?v=d34b6420" alt="Design Museum Foundation home page redesign" data-cap="Design Museum Foundation home page redesign" loading="lazy" class="on"></div><figcaption class="cap">Design Museum Foundation home page redesign</figcaption></figure></div>
+</details></li></ul></section><section class="panel" id="about" data-ink="k" data-head="I check the file before anyone else has to." aria-label="About"><h2 class="nojs-only">About</h2><div class="about"><div><p>I’m a graphic designer with a background in book cover design, layout and commercial print. As the sole in-house designer at Montco Advertising Specialties, I refined client artwork, prepared designs for print and matched critical colors. My background in digital imaging at Reed Technology also informs my approach to visual clarity, composition and the details that shape a finished design.</p>
+<p class="tools">Illustrator, InDesign, Photoshop, Acrobat preflight, vector redraws, color separation, spot and process color, bleed and trim, customer proofs, file cleanup.</p><div class="contact" id="contact"><p class="sc">Contact</p><p>Open to full-time, part-time, contract and remote production art and design work.</p><p class="mail"><a href="mailto:aallingham64@gmail.com">aallingham64@gmail.com</a></p></div></div><div><ul class="jobs">
     <li><span>2011 to 2021</span><div><h3>Freelance graphic designer</h3><p>Book covers, branding and print pieces for independent clients.</p></div></li>
     <li><span>2014 to 2017</span><div><h3>Production artist and graphic designer, Montco Advertising Specialties</h3><p>Took over the art department two weeks after hire and was its sole artist for nearly three years, preparing and proofing all client artwork. Calibrated the Canon production press twice daily and matched color on jobs that called for it.</p></div></li>
-    <li><span>2003 to 2013</span><div><h3>Digital asset technician, Reed Technology</h3><p>Produced and proofed chemical and technical drawings for U.S. patent submissions.</p></div></li>
-  </ul>
-</div></section>
-
-<section id="contact"><div class="wrap two">
-  <h2>Contact</h2>
-  <div>
-    <p>Open to full-time, part-time, contract and remote production art and design work.</p>
-    <p class="mail"><a href="mailto:aallingham64@gmail.com">aallingham64@gmail.com</a></p>
-  </div>
-</div></section>
-<footer><div class="wrap">© 2026 Adam Allingham</div></footer>
-</main>
-
-<article class="piece" id="shocking-verbs" data-view="piece" data-title="Shocking Verbs, Lawless Nouns">
-  <div class="wrap">
-    <div class="bar"><a class="who" href="#top">Adam Allingham</a><a href="#work">All work</a></div>
-    <header><h1 tabindex="-1">Shocking Verbs, Lawless Nouns</h1><p class="kind">Anthology cover, 2021</p><p class="about">Front, spine and back for a short story anthology, set up for print.</p></header>
-    <div class="plates"><figure><img src="images/shocking-verbs-front.jpg?v=ad8745c3" alt="Front cover: a dark river valley under bold title type" loading="lazy"><figcaption>Front cover: a dark river valley under bold title type</figcaption></figure><figure><img src="images/shocking-verbs-wrap.jpg?v=eb84cfc6" alt="Full wrap: back, spine and front" loading="lazy"><figcaption>Full wrap: back, spine and front</figcaption></figure></div>
-    <nav class="next" aria-label="More work"><a href="#design-museum"><span>Previous</span><b>Design Museum Foundation</b></a><a href="#lady-in-white"><span>Next</span><b>Lady in White</b></a></nav>
-  </div>
-</article>
-<article class="piece" id="lady-in-white" data-view="piece" data-title="Lady in White">
-  <div class="wrap">
-    <div class="bar"><a class="who" href="#top">Adam Allingham</a><a href="#work">All work</a></div>
-    <header><h1 tabindex="-1">Lady in White</h1><p class="kind">Anthology cover</p><p class="about">Front, spine and back for a five-author anthology about a ghostly hitchhiker.</p></header>
-    <div class="plates"><figure><img src="images/lady-in-white-front.jpg?v=24d5a889" alt="Front cover: a woman in white on a rain-soaked painted street" loading="lazy"><figcaption>Front cover: a woman in white on a rain-soaked painted street</figcaption></figure><figure><img src="images/lady-in-white-wrap.jpg?v=de904b9c" alt="Full wrap: back, spine and front" loading="lazy"><figcaption>Full wrap: back, spine and front</figcaption></figure></div>
-    <nav class="next" aria-label="More work"><a href="#shocking-verbs"><span>Previous</span><b>Shocking Verbs, Lawless Nouns</b></a><a href="#lost-colony"><span>Next</span><b>The Lost Colony of Roanoke</b></a></nav>
-  </div>
-</article>
-<article class="piece" id="lost-colony" data-view="piece" data-title="The Lost Colony of Roanoke">
-  <div class="wrap">
-    <div class="bar"><a class="who" href="#top">Adam Allingham</a><a href="#work">All work</a></div>
-    <header><h1 tabindex="-1">The Lost Colony of Roanoke</h1><p class="kind">Anthology cover</p><p class="about">Front, spine and back for a four-author anthology, built around a watercolor forest.</p></header>
-    <div class="plates"><figure><img src="images/lost-colony-front.jpg?v=814dda79" alt="Front cover: title in a dark band across a watercolor forest" loading="lazy"><figcaption>Front cover: title in a dark band across a watercolor forest</figcaption></figure><figure><img src="images/lost-colony-wrap.jpg?v=491300f1" alt="Full wrap: back, spine and front" loading="lazy"><figcaption>Full wrap: back, spine and front</figcaption></figure></div>
-    <nav class="next" aria-label="More work"><a href="#lady-in-white"><span>Previous</span><b>Lady in White</b></a><a href="#letter-men"><span>Next</span><b>The Letter Men</b></a></nav>
-  </div>
-</article>
-<article class="piece" id="letter-men" data-view="piece" data-title="The Letter Men">
-  <div class="wrap">
-    <div class="bar"><a class="who" href="#top">Adam Allingham</a><a href="#work">All work</a></div>
-    <header><h1 tabindex="-1">The Letter Men</h1><p class="kind">Memoir cover</p><p class="about">Front, spine and back for a memoir from the Pearl S. Buck Writing Center Press.</p></header>
-    <div class="plates"><figure><img src="images/letter-men-front.jpg?v=94e6f8d1" alt="Front cover: nine silhouettes above the title, a torn letter below" loading="lazy"><figcaption>Front cover: nine silhouettes above the title, a torn letter below</figcaption></figure><figure><img src="images/letter-men-wrap.jpg?v=236e7f34" alt="Full wrap: back, spine and front" loading="lazy"><figcaption>Full wrap: back, spine and front</figcaption></figure></div>
-    <nav class="next" aria-label="More work"><a href="#lost-colony"><span>Previous</span><b>The Lost Colony of Roanoke</b></a><a href="#adalyn"><span>Next</span><b>Adalyn</b></a></nav>
-  </div>
-</article>
-<article class="piece" id="adalyn" data-view="piece" data-title="Adalyn">
-  <div class="wrap">
-    <div class="bar"><a class="who" href="#top">Adam Allingham</a><a href="#work">All work</a></div>
-    <header><h1 tabindex="-1">Adalyn</h1><p class="kind">Toy brand and packaging</p><p class="about">Logo, box, blister card, hang tag and a bus shelter ad, with spot and process color specs for print.</p></header>
-    <div class="plates"><figure><img src="images/adalyn-bus-shelter.jpg?v=e3e35366" alt="Adalyn Magic Girl ad, shown in a bus shelter mockup" loading="lazy"><figcaption>Adalyn Magic Girl ad, shown in a bus shelter mockup</figcaption></figure><figure><img src="images/adalyn-logo.jpg?v=f7c39fa3" alt="Adalyn logo with color specs" loading="lazy"><figcaption>Adalyn logo with color specs</figcaption></figure><figure><img src="images/adalyn-box.jpg?v=6c6c15af" alt="Adalyn Magic Girl box packaging" loading="lazy"><figcaption>Adalyn Magic Girl box packaging</figcaption></figure><figure><img src="images/adalyn-blister.jpg?v=1d7f444e" alt="Adalyn Magic Girl blister card packaging" loading="lazy"><figcaption>Adalyn Magic Girl blister card packaging</figcaption></figure><figure><img src="images/adalyn-hangtag.jpg?v=1c0af49c" alt="Adalyn hang tag with color specs" loading="lazy"><figcaption>Adalyn hang tag with color specs</figcaption></figure></div>
-    <nav class="next" aria-label="More work"><a href="#letter-men"><span>Previous</span><b>The Letter Men</b></a><a href="#chava-juice"><span>Next</span><b>Chava Juice</b></a></nav>
-  </div>
-</article>
-<article class="piece" id="chava-juice" data-view="piece" data-title="Chava Juice">
-  <div class="wrap">
-    <div class="bar"><a class="who" href="#top">Adam Allingham</a><a href="#work">All work</a></div>
-    <header><h1 tabindex="-1">Chava Juice</h1><p class="kind">Logo and poster</p><p class="about">Logo and an in-store poster for a juice bar.</p></header>
-    <div class="plates"><figure><img src="images/chava-logo.jpg?v=76cec2b3" alt="Chava Juice logo" loading="lazy"><figcaption>Chava Juice logo</figcaption></figure><figure><img src="images/chava-poster.jpg?v=05a15372" alt="Chava Juice poster, shown in a mall mockup" loading="lazy"><figcaption>Chava Juice poster, shown in a mall mockup</figcaption></figure></div>
-    <nav class="next" aria-label="More work"><a href="#adalyn"><span>Previous</span><b>Adalyn</b></a><a href="#montco-metal"><span>Next</span><b>Montco Metal 2016</b></a></nav>
-  </div>
-</article>
-<article class="piece" id="montco-metal" data-view="piece" data-title="Montco Metal 2016">
-  <div class="wrap">
-    <div class="bar"><a class="who" href="#top">Adam Allingham</a><a href="#work">All work</a></div>
-    <header><h1 tabindex="-1">Montco Metal 2016</h1><p class="kind">Catalog covers, Montco Advertising Specialties</p><p class="about">Front and back covers for the 2016 metal products catalog.</p></header>
-    <div class="plates"><figure><img src="images/montco-metal-front.jpg?v=a62582a5" alt="Montco Metal 2016 catalog front cover" loading="lazy"><figcaption>Montco Metal 2016 catalog front cover</figcaption></figure><figure><img src="images/montco-metal-back.jpg?v=ba58beb9" alt="Montco Metal 2016 catalog back cover" loading="lazy"><figcaption>Montco Metal 2016 catalog back cover</figcaption></figure></div>
-    <nav class="next" aria-label="More work"><a href="#chava-juice"><span>Previous</span><b>Chava Juice</b></a><a href="#product-showcase"><span>Next</span><b>2017 Digital Product Showcase</b></a></nav>
-  </div>
-</article>
-<article class="piece" id="product-showcase" data-view="piece" data-title="2017 Digital Product Showcase">
-  <div class="wrap">
-    <div class="bar"><a class="who" href="#top">Adam Allingham</a><a href="#work">All work</a></div>
-    <header><h1 tabindex="-1">2017 Digital Product Showcase</h1><p class="kind">Catalog cover, Montco Advertising Specialties</p><p class="about">Cover for the 2017 digital product showcase catalog.</p></header>
-    <div class="plates"><figure><img src="images/montco-showcase-2017.jpg?v=4338d128" alt="2017 Digital Product Showcase catalog cover" loading="lazy"></figure></div>
-    <nav class="next" aria-label="More work"><a href="#montco-metal"><span>Previous</span><b>Montco Metal 2016</b></a><a href="#syncsite"><span>Next</span><b>Syncsite</b></a></nav>
-  </div>
-</article>
-<article class="piece" id="syncsite" data-view="piece" data-title="Syncsite">
-  <div class="wrap">
-    <div class="bar"><a class="who" href="#top">Adam Allingham</a><a href="#work">All work</a></div>
-    <header><h1 tabindex="-1">Syncsite</h1><p class="kind">Logo, shown on a coaster mockup</p></header>
-    <div class="plates"><figure><img src="images/syncsite-coaster.jpg?v=8514f3dc" alt="Syncsite logo on a round coaster mockup" loading="lazy"></figure></div>
-    <nav class="next" aria-label="More work"><a href="#product-showcase"><span>Previous</span><b>2017 Digital Product Showcase</b></a><a href="#grumpy-monster"><span>Next</span><b>Grumpy Monster</b></a></nav>
-  </div>
-</article>
-<article class="piece" id="grumpy-monster" data-view="piece" data-title="Grumpy Monster">
-  <div class="wrap">
-    <div class="bar"><a class="who" href="#top">Adam Allingham</a><a href="#work">All work</a></div>
-    <header><h1 tabindex="-1">Grumpy Monster</h1><p class="kind">Character logo</p></header>
-    <div class="plates"><figure><img src="images/grumpy-monster.jpg?v=04680d02" alt="Grumpy Monster character logo" loading="lazy"></figure></div>
-    <nav class="next" aria-label="More work"><a href="#syncsite"><span>Previous</span><b>Syncsite</b></a><a href="#dynamo-brigsby"><span>Next</span><b>Dynamo Brigsby</b></a></nav>
-  </div>
-</article>
-<article class="piece" id="dynamo-brigsby" data-view="piece" data-title="Dynamo Brigsby">
-  <div class="wrap">
-    <div class="bar"><a class="who" href="#top">Adam Allingham</a><a href="#work">All work</a></div>
-    <header><h1 tabindex="-1">Dynamo Brigsby</h1><p class="kind">Logo studies</p></header>
-    <div class="plates"><figure><img src="images/dynamo.jpg?v=89b39ddb" alt="Five Dynamo Brigsby logo studies" loading="lazy"></figure></div>
-    <nav class="next" aria-label="More work"><a href="#grumpy-monster"><span>Previous</span><b>Grumpy Monster</b></a><a href="#pic-a-lilli"><span>Next</span><b>Pic-A-Lilli Inn</b></a></nav>
-  </div>
-</article>
-<article class="piece" id="pic-a-lilli" data-view="piece" data-title="Pic-A-Lilli Inn">
-  <div class="wrap">
-    <div class="bar"><a class="who" href="#top">Adam Allingham</a><a href="#work">All work</a></div>
-    <header><h1 tabindex="-1">Pic-A-Lilli Inn</h1><p class="kind">Banner</p></header>
-    <div class="plates"><figure><img src="images/picalilli-banner.jpg?v=437e2535" alt="Pic-A-Lilli Inn King of the Wings banner" loading="lazy"></figure></div>
-    <nav class="next" aria-label="More work"><a href="#dynamo-brigsby"><span>Previous</span><b>Dynamo Brigsby</b></a><a href="#church-boys"><span>Next</span><b>Church Boys</b></a></nav>
-  </div>
-</article>
-<article class="piece" id="church-boys" data-view="piece" data-title="Church Boys">
-  <div class="wrap">
-    <div class="bar"><a class="who" href="#top">Adam Allingham</a><a href="#work">All work</a></div>
-    <header><h1 tabindex="-1">Church Boys</h1><p class="kind">Artwork</p></header>
-    <div class="plates"><figure><img src="images/church-boys.jpg?v=85d49f8d" alt="Church Boys artwork" loading="lazy"></figure></div>
-    <nav class="next" aria-label="More work"><a href="#pic-a-lilli"><span>Previous</span><b>Pic-A-Lilli Inn</b></a><a href="#cleancrew"><span>Next</span><b>CleanCrew</b></a></nav>
-  </div>
-</article>
-<article class="piece" id="cleancrew" data-view="piece" data-title="CleanCrew">
-  <div class="wrap">
-    <div class="bar"><a class="who" href="#top">Adam Allingham</a><a href="#work">All work</a></div>
-    <header><h1 tabindex="-1">CleanCrew</h1><p class="kind">Mobile app concept, 2018</p><p class="about">An app concept for organizing neighborhood litter cleanups.</p></header>
-    <div class="plates"><figure><img src="images/cleancrew-title.jpg?v=6c3fdc89" alt="CleanCrew mobile app concept, title board" loading="lazy"><figcaption>CleanCrew mobile app concept, title board</figcaption></figure><figure><img src="images/cleancrew-map.jpg?v=bb78857e" alt="CleanCrew map view for tagging litter" loading="lazy"><figcaption>CleanCrew map view for tagging litter</figcaption></figure></div>
-    <nav class="next" aria-label="More work"><a href="#church-boys"><span>Previous</span><b>Church Boys</b></a><a href="#design-museum"><span>Next</span><b>Design Museum Foundation</b></a></nav>
-  </div>
-</article>
-<article class="piece" id="design-museum" data-view="piece" data-title="Design Museum Foundation">
-  <div class="wrap">
-    <div class="bar"><a class="who" href="#top">Adam Allingham</a><a href="#work">All work</a></div>
-    <header><h1 tabindex="-1">Design Museum Foundation</h1><p class="kind">Website home page redesign</p><p class="about">A home page redesign for a nomadic design museum.</p></header>
-    <div class="plates"><figure><img src="images/design-museum-home.jpg?v=e3e2a380" alt="Design Museum Foundation home page redesign" loading="lazy"></figure></div>
-    <nav class="next" aria-label="More work"><a href="#cleancrew"><span>Previous</span><b>CleanCrew</b></a><a href="#shocking-verbs"><span>Next</span><b>Shocking Verbs, Lawless Nouns</b></a></nav>
-  </div>
-</article>
+    <li><span>2003 to 2013</span><div><h3>Digital asset technician, Reed Technology</h3><p>Prepared and proofed drawings for U.S. patent submissions.</p></div></li>
+  </ul></div></div></section>
+</div>
+<footer class="foot"><span class="dot" aria-hidden="true"></span>© 2026 Adam Allingham</footer>
+</div>
 <script>
-{
-  const views = [...document.querySelectorAll('[data-view]')];
-  const home = document.getElementById('home');
-  const base = document.title;
-  function show() {
-    const id = decodeURIComponent(location.hash.slice(1));
-    const p = views.find(v => v.dataset.view === 'piece' && v.id === id);
-    views.forEach(v => v.classList.remove('on'));
-    if (p) {
-      p.classList.add('on');
-      document.title = p.dataset.title + ' | Adam Allingham';
-      window.scrollTo(0, 0);
-      p.querySelector('h1').focus({preventScroll: true});
-    } else {
-      home.classList.add('on');
-      document.title = base;
-      const t = id && document.getElementById(id);
-      if (t && id !== 'top') t.scrollIntoView(); else window.scrollTo(0, 0);
-    }
+(() => {
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  const h1 = document.querySelector('.hl h1'), work = document.querySelector('.work'), run = document.querySelector('.run');
+  const tabs = [...document.querySelectorAll('.tabs a')], panels = [...document.querySelectorAll('.panel')];
+  let current = null, t = 0;
+
+  function setHead(text, animate) {
+    clearTimeout(t);
+    if (!animate || calm.matches) { h1.textContent = text; h1.classList.remove('out'); return; }
+    h1.classList.add('out');
+    t = setTimeout(() => { h1.textContent = text; h1.classList.remove('out'); }, 250);
   }
-  addEventListener('hashchange', show);
-  show();
-}
+  function placeRun() {
+    const a = tabs.find(x => x.getAttribute('aria-current') === 'true'); if (!a) return;
+    run.style.width = Math.max(0, a.offsetLeft + a.offsetWidth - a.parentNode.scrollLeft - run.offsetLeft) + 'px';
+  }
+  function openTab(id, animate) {
+    const p = panels.find(x => x.id === id) || panels[0];
+    if (current === p.id) return p;
+    current = p.id;
+    panels.forEach(x => x.classList.toggle('on', x === p));
+    tabs.forEach(a => a.setAttribute('aria-current', a.hash.slice(1) === p.id));
+    document.body.dataset.a = p.dataset.ink;
+    setHead(p.dataset.head, animate);
+    placeRun();
+    if (animate) { work.classList.remove('draw'); void work.offsetWidth; work.classList.add('draw'); }
+    return p;
+  }
+  function route(animate) {
+    const id = decodeURIComponent(location.hash.slice(1));
+    const el = id && document.getElementById(id);
+    if (el && el.tagName === 'LI') {
+      openTab(el.closest('.panel').id, animate);
+      const d = el.querySelector('details'); if (!d.open) d.open = true;
+      if (el.scrollIntoView) el.scrollIntoView({block: 'nearest'});
+    } else if (el && el.closest && el.closest('.panel') && el.tagName !== 'SECTION') {
+      openTab(el.closest('.panel').id, animate);
+      if (el.scrollIntoView) el.scrollIntoView({block: 'start'});
+    } else openTab(id, animate);
+  }
+  tabs.forEach(a => a.addEventListener('click', e => {
+    e.preventDefault(); history.replaceState(null, '', a.hash); openTab(a.hash.slice(1), true);
+  }));
+  addEventListener('hashchange', () => route(true));
+  addEventListener('resize', placeRun);
+  document.querySelector('.tabs').addEventListener('scroll', placeRun, {passive: true});
+  document.querySelector('.tabs').addEventListener('keydown', e => {
+    const i = tabs.indexOf(document.activeElement); if (i < 0) return;
+    const j = {ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1}[e.key];
+    if (j === undefined) return;
+    e.preventDefault(); tabs[(j + tabs.length) % tabs.length].focus();
+  });
+  document.querySelector('.mast > a').addEventListener('click', e => {
+    e.preventDefault(); history.replaceState(null, '', '#contact'); route(true);
+  });
+
+  /* One project open at a time */
+  document.querySelectorAll('details').forEach(d => d.addEventListener('toggle', () => {
+    if (!d.open) return;
+    document.querySelectorAll('details[open]').forEach(o => { if (o !== d) o.open = false; });
+    history.replaceState(null, '', '#' + d.closest('li').id);
+  }));
+
+  /* Pictures: tap the picture or a number */
+  document.querySelectorAll('.body figure').forEach(f => {
+    const imgs = [...f.querySelectorAll('img')], nums = [...f.querySelectorAll('.pager button')], cap = f.querySelector('.cap');
+    if (imgs.length < 2) return;
+    let i = 0;
+    const show = j => {
+      i = (j + imgs.length) % imgs.length;
+      imgs.forEach((im, k) => im.classList.toggle('on', k === i));
+      nums.forEach((b, k) => b.setAttribute('aria-current', k === i));
+      cap.textContent = imgs[i].dataset.cap;
+    };
+    f.querySelector('.stage').addEventListener('click', () => show(i + 1));
+    nums.forEach((b, k) => b.addEventListener('click', () => show(k)));
+  });
+
+  route(false);
+  if (document.fonts) document.fonts.ready.then(placeRun);
+})();
 </script>
 </body>
 </html>
