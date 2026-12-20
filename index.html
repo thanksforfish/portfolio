@@ -114,13 +114,24 @@ details[open] summary b{color:var(--a)}
 @media(prefers-reduced-motion:no-preference){
   .js .work.draw::before{animation:draw .6s var(--ease) both}
   .js .hl h1{transition:opacity .25s}.js .hl h1.out{opacity:0}
-  .js details[open] .body{animation:rise .4s var(--ease) both}
-  .js .stage img.on{animation:fade .35s both}
+  .js details[open] .body>*{animation:up .5s var(--ease) both}
+  .js details[open] .body>*:nth-child(2){animation-delay:.07s}
+  .js details[open] .body>*:nth-child(3){animation-delay:.14s}
+  .js .stage img.on{animation:pic .45s var(--ease) both}
+  /* Tab panels and About: rows and blocks come in one after another */
+  .js .panel.enter .rows>li,.js .panel.enter .about>*{animation:up .55s var(--ease) both;animation-delay:calc(var(--i,0) * 55ms)}
+  .js .hl h1.in{animation:up .7s var(--ease) both}
+  /* Closing: arrow, title color and side tick let go right away */
+  .js details.closing .ar{transform:none;color:var(--soft)}
+  .js details.closing summary b{color:var(--ink)}
+  .js .rows>li:has(details.closing)::before{transform:scaleX(0)}
 }
 @media(prefers-reduced-motion:reduce){.run,.dot,.rows>li::before,.ar,summary b{transition:none}}
 @keyframes draw{from{transform:scaleY(0)}to{transform:none}}
 @keyframes rise{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes pic{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
 
 @media(max-width:760px){
   summary{grid-template-columns:minmax(0,1fr) 16px;gap:2px 12px}
@@ -202,6 +213,30 @@ details[open] summary b{color:var(--a)}
   const h1 = document.querySelector('.hl h1'), work = document.querySelector('.work'), run = document.querySelector('.run');
   const tabs = [...document.querySelectorAll('.tabs a')], panels = [...document.querySelectorAll('.panel')];
   let current = null, t = 0;
+  const EASE = 'cubic-bezier(.2,.7,.1,1)';
+  const moves = el => !calm.matches && el && typeof el.animate === 'function';
+  /* Stagger order for rows and About blocks */
+  panels.forEach(p => p.querySelectorAll('.rows>li, .about>*').forEach((x, i) => x.style.setProperty('--i', Math.min(i, 9))));
+  function enter(p) {
+    if (calm.matches) return;
+    p.classList.remove('enter'); void p.offsetWidth; p.classList.add('enter');
+  }
+  function closeRow(d) {
+    if (!d.open || d.classList.contains('closing')) return;
+    const b = d.querySelector('.body');
+    if (!moves(b)) { d.open = false; return; }
+    d.classList.add('closing'); b.style.overflow = 'hidden';
+    const a = b.animate([{height: b.offsetHeight + 'px', opacity: 1}, {height: '0px', opacity: 0}],
+                        {duration: 300, easing: EASE});
+    a.onfinish = a.oncancel = () => { d.open = false; d.classList.remove('closing'); b.style.overflow = ''; };
+  }
+  function openRow(d) {
+    const b = d.querySelector('.body');
+    if (!moves(b)) return;
+    b.style.overflow = 'hidden';
+    const a = b.animate([{height: '0px'}, {height: b.scrollHeight + 'px'}], {duration: 420, easing: EASE});
+    a.onfinish = a.oncancel = () => { b.style.overflow = ''; };
+  }
 
   function setHead(text, animate) {
     clearTimeout(t);
@@ -222,6 +257,7 @@ details[open] summary b{color:var(--a)}
     document.body.dataset.a = p.dataset.ink;
     setHead(p.dataset.head, animate);
     placeRun();
+    if (animate) enter(p);
     if (animate) { work.classList.remove('draw'); void work.offsetWidth; work.classList.add('draw'); }
     return p;
   }
@@ -254,11 +290,17 @@ details[open] summary b{color:var(--a)}
   });
 
   /* One project open at a time */
-  document.querySelectorAll('details').forEach(d => d.addEventListener('toggle', () => {
-    if (!d.open) return;
-    document.querySelectorAll('details[open]').forEach(o => { if (o !== d) o.open = false; });
-    history.replaceState(null, '', '#' + d.closest('li').id);
-  }));
+  document.querySelectorAll('details').forEach(d => {
+    d.querySelector('summary').addEventListener('click', e => {
+      if (d.open && moves(d.querySelector('.body'))) { e.preventDefault(); closeRow(d); }
+    });
+    d.addEventListener('toggle', () => {
+      if (!d.open || d.classList.contains('closing')) return;
+      document.querySelectorAll('details[open]').forEach(o => { if (o !== d) closeRow(o); });
+      history.replaceState(null, '', '#' + d.closest('li').id);
+      openRow(d);
+    });
+  });
 
   /* Pictures: tap the picture or a number */
   document.querySelectorAll('.body figure').forEach(f => {
@@ -276,6 +318,8 @@ details[open] summary b{color:var(--a)}
   });
 
   route(false);
+  /* First visit: headline and the open tab's rows come in */
+  if (!calm.matches) { h1.classList.add('in'); const p = panels.find(x => x.id === current); if (p) enter(p); }
   if (document.fonts) document.fonts.ready.then(placeRun);
 })();
 </script>
