@@ -46,7 +46,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .tabbar{position:relative}
 .tabs{position:relative;display:flex;gap:clamp(20px,3vw,40px);padding-bottom:14px;overflow-x:auto;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
-.tabs a{color:var(--soft);text-decoration:none;white-space:nowrap}
+.tabs a{color:var(--soft);text-decoration:none;white-space:nowrap;font:500 clamp(24px,2.6vw,32px)/1.2 var(--serif);font-variation-settings:"SOFT" 50}
 .tabs a:hover,.tabs a[aria-current=true]{color:var(--ink)}
 .run{position:absolute;left:calc(-1 * var(--in));bottom:0;height:1px;width:0;background:var(--a);transition:width .45s var(--ease)}
 .nojs .run{display:none}
@@ -88,7 +88,7 @@ details[open] summary b{color:var(--a)}
 /* About */
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);padding:clamp(28px,4vw,44px) 0 48px}
 .about p{margin:0 0 1em;max-width:34em}
-.me{display:block;width:112px;height:112px;margin:0 0 24px;border:1px solid var(--rule)}
+.portrait{display:block;width:112px;height:112px;margin:0 0 24px;border:1px solid var(--rule)}
 .tools{color:var(--soft);font-size:15px}
 .jobs{list-style:none;margin:0;padding:0}
 .jobs li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:14px;padding:16px 0;border-top:1px solid var(--rule)}
@@ -116,6 +116,7 @@ details[open] summary b{color:var(--a)}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 
 @media(max-width:760px){
+  .tabs{gap:18px}.tabs a{font-size:22px}
   summary{grid-template-columns:minmax(0,1fr) 16px;gap:2px 12px}
   summary em{grid-row:2}.ar{grid-row:1/3;grid-column:2;align-self:center}
   .words,.about{grid-template-columns:minmax(0,1fr)}
@@ -182,7 +183,7 @@ details[open] summary b{color:var(--a)}
 <summary><b>CleanCrew</b><em>Mobile app concept, 2018</em><span class="ar" aria-hidden="true">&#8594;</span></summary>
 <div class="body"><div class="words"><p>An app concept for organizing neighborhood litter cleanups.</p><dl class="facts"><div><dt class="sc">Kind</dt><dd>Mobile app concept, 2018</dd></div><div><dt class="sc">Year</dt><dd>2018</dd></div></dl></div>
 <figure><button class="stage" type="button" aria-label="Next picture of CleanCrew"><img src="images/cleancrew-title.jpg?v=a6db70aa" alt="CleanCrew mobile app concept, title board" data-cap="CleanCrew mobile app concept, title board" loading="lazy" class="on"><img src="images/cleancrew-map.jpg?v=75159148" alt="CleanCrew map view for tagging litter" data-cap="CleanCrew map view for tagging litter" loading="lazy"></button><div class="pager" role="group" aria-label="Pictures"><button type="button" aria-current="true" aria-label="Picture 1 of 2">01</button><button type="button" aria-current="false" aria-label="Picture 2 of 2">02</button></div><figcaption class="cap">CleanCrew mobile app concept, title board</figcaption></figure></div>
-</details></li></ul></section><section class="panel" id="about" data-ink="k" data-head="I check the file before anyone else has to." aria-label="About"><h2 class="nojs-only">About</h2><div class="about"><div><img class="me" src="images/adam-bw.jpg?v=200aad6f" alt="Adam Allingham" width="112" height="112"><p>I’m a graphic designer with a background in book cover design, layout and commercial print. As the sole in-house designer at Montco Advertising Specialties, I refined client artwork, prepared designs for print and matched critical colors. Before that, at Reed Technology, I cleaned up patent drawings and made the representative figure for each patent's front page.</p>
+</details></li></ul></section><section class="panel" id="about" data-ink="k" data-head="I check the file before anyone else has to." aria-label="About"><h2 class="nojs-only">About</h2><div class="about"><div><img class="portrait" src="images/adam-bw.jpg?v=200aad6f" alt="Adam Allingham" width="112" height="112"><p>I’m a graphic designer with a background in book cover design, layout and commercial print. As the sole in-house designer at Montco Advertising Specialties, I refined client artwork, prepared designs for print and matched critical colors. Before that, at Reed Technology, I cleaned up patent drawings and made the representative figure for each patent's front page.</p>
 <p class="tools">Illustrator, InDesign, Photoshop, Acrobat preflight, vector redraws, color separation, spot and process color, bleed and trim, customer proofs, file cleanup.</p><div class="contact" id="contact"><p class="sc">Contact</p><p>Open to full-time, part-time, contract and remote production art and design work.</p><p class="mail"><a href="mailto:aallingham64@gmail.com">aallingham64@gmail.com</a></p></div></div><div><ul class="jobs">
     <li><span>2011 to 2021</span><div><h3>Freelance graphic designer</h3><p>Book covers, branding and print pieces for independent clients.</p></div></li>
     <li><span>2014 to 2017</span><div><h3>Production artist and graphic designer, Montco Advertising Specialties</h3><p>Took over the art department two weeks after hire and was its sole artist for nearly three years, preparing and proofing all client artwork. Calibrated the Canon production press twice daily and matched color on jobs that called for it.</p></div></li>
