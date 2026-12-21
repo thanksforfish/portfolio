@@ -16,7 +16,7 @@
 --c:#00a8e0;--m:#e8288f;--y:#f5c800;--k:#7486ff;--a:var(--c);
 --serif:"Fraunces",Georgia,serif;--sans:"Hanken Grotesk",system-ui,sans-serif;
 --ease:cubic-bezier(.2,.7,.1,1);--pad:clamp(20px,7vw,112px);--in:clamp(20px,3vw,40px)}
-body[data-a=c]{--a:var(--c)}body[data-a=m]{--a:var(--m)}body[data-a=y]{--a:var(--y)}body[data-a=k]{--a:var(--k)}
+/* Dec 21: Adam: three colors only (ocean foam, deep magenta, light indigo), passed around per tab; old solid CMYK line colors dropped */body{--fo:#a8e1ec;--mg:#b04088;--ix:#8d91e6}body[data-a=c]{--a:#a8e1ec;--pf:100% 0%;--pm:0% 100%;--pi:50% 0%;--lv:linear-gradient(to bottom,var(--fo),var(--ix) 50%,var(--mg));--lh:linear-gradient(90deg,var(--mg),var(--ix) 50%,var(--fo))}body[data-a=m]{--a:#d4589f;--pf:0% 100%;--pm:100% 0%;--pi:50% 100%;--lv:linear-gradient(to bottom,var(--mg),var(--fo) 50%,var(--ix));--lh:linear-gradient(90deg,var(--fo),var(--mg) 50%,var(--ix))}body[data-a=y]{--a:#9ca0f2;--pf:50% 100%;--pm:100% 100%;--pi:0% 0%;--lv:linear-gradient(to bottom,var(--ix),var(--mg) 50%,var(--fo));--lh:linear-gradient(90deg,var(--ix),var(--fo) 50%,var(--mg))}body[data-a=k]{--a:#c08ad8;--pf:0% 0%;--pm:50% 0%;--pi:100% 100%;--lv:linear-gradient(to bottom,var(--fo),var(--mg) 50%,var(--ix));--lh:linear-gradient(90deg,var(--ix),var(--mg) 50%,var(--fo))}
 *{box-sizing:border-box;min-width:0}
 h1,h2,h3,summary b,.mail{font-variation-settings:"SOFT" 50}
 /* Dec 20, Adam: dark indigo, a very muted radial lift toward the upper right. Fixed layer so it holds while scrolling, phones included. */
@@ -46,24 +46,24 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .hl h1{color:#d3cec5}
 .hl{opacity:.65} /* Dec 21: Adam: fade the big headlines more */
 /* Dec 21: headline gradient, indigo into each tab's accent color (Adam: all four); was preview: headline in a gradient that follows the background glow (lower left to upper right) */
-@supports ((-webkit-background-clip:text) or (background-clip:text)){.hl h1{width:fit-content;background:linear-gradient(20deg,#5f62a4 0%,#7477b8 50%,#8a8dca 100%);background:linear-gradient(20deg,#5f62a4 0%,color-mix(in srgb,var(--a) 70%,#8a8dca) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){.hl h1{width:fit-content;background:linear-gradient(20deg,#5f62a4 0%,#7477b8 50%,#8a8dca 100%);background:linear-gradient(20deg,#5f62a4 0%,color-mix(in srgb,var(--a) 70%,#8a8dca) 100%);/* Dec 21 later: Adam: mostly lighter indigo, only faintly foam and magenta */background:radial-gradient(ellipse 55% 100% at var(--pf),#a8e1ec,transparent 70%),radial-gradient(ellipse 55% 100% at var(--pm),#b04088,transparent 70%),#9a9eea;background:radial-gradient(ellipse 55% 100% at var(--pf),color-mix(in srgb,var(--fo) 45%,transparent),transparent 70%),radial-gradient(ellipse 55% 100% at var(--pm),color-mix(in srgb,var(--mg) 40%,transparent),transparent 70%),#9a9eea;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}}
 
 /* The open tab's color takes the line from the tab bar down through the work. */
 .work{position:relative}
-.work::before{content:"";position:absolute;left:calc(-1 * var(--in));top:0;bottom:0;width:1px;background:var(--a);transform-origin:top}
+.work::before{content:"";position:absolute;left:calc(-1 * var(--in));top:0;bottom:0;width:1px;background:var(--a);background:var(--lv);transform-origin:top}
 .tabbar{position:relative}
 .tabs{position:relative;display:flex;gap:clamp(20px,3vw,40px);padding-bottom:14px;overflow-x:auto;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
 .tabs a{color:var(--soft);text-decoration:none;white-space:nowrap}
 .tabs a:hover,.tabs a[aria-current=true]{color:var(--ink)}
-.run{position:absolute;left:calc(-1 * var(--in));bottom:0;height:1px;width:0;background:var(--a);transition:width .45s var(--ease)}
+.run{position:absolute;left:calc(-1 * var(--in));bottom:0;height:1px;width:0;background:var(--a);background:var(--lh);transition:width .45s var(--ease)}
 .nojs .run{display:none}
 
 .js .panel{display:none}.js .panel.on{display:block}
 .nojs .panel>h2{margin:40px 0 8px;font:500 26px var(--serif)}
 .rows{list-style:none;margin:0;padding:0}
 .rows>li{position:relative;border-bottom:1px solid var(--rule)}
-.rows>li::before{content:"";position:absolute;left:calc(-1 * var(--in));top:31px;width:calc(var(--in) - 10px);height:1px;background:var(--a);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.rows>li::before{content:"";position:absolute;left:calc(-1 * var(--in));top:31px;width:calc(var(--in) - 10px);height:1px;background:var(--a);background:var(--lh);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
 .rows>li:hover::before,.rows>li:has(details[open])::before{transform:none}
 summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto 20px;gap:20px;align-items:baseline;padding:18px 0}
 summary::-webkit-details-marker{display:none}
