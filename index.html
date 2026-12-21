@@ -41,8 +41,12 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .mast .me span{color:var(--soft);font-size:15px}
 .mast>a{color:var(--soft);font-size:15px;text-decoration:none}.mast>a:hover{color:var(--ink)}
 
-.hl{padding:clamp(56px,11vh,128px) 0 clamp(34px,6vh,60px);font-size:clamp(34px,5vw,62px)}
-.hl h1{font:500 1em/1.1 var(--serif);letter-spacing:-.015em;max-width:15em;margin:0;min-height:2.24em}
+.hl{padding:clamp(40px,8vh,96px) 0;font-size:clamp(34px,5vw,62px)}
+/* Dec 21: Adam: the headline sits centered between the masthead and the tabs, on every tab. Equal space above and below;
+   the row is as tall as the longest headline at this width (set by script as --hlh), so shorter ones center inside it. */
+.hl{position:relative;display:grid;grid-template-rows:minmax(var(--hlh,2.2em),auto);align-items:center}
+.hl h1{font:500 1em/1.1 var(--serif);letter-spacing:-.015em;max-width:15em;margin:0}
+.hl .measure{position:absolute;left:0;right:0;top:0;visibility:hidden;pointer-events:none}
 /* Dec 20, Adam: headline pressed into the page, like a blind deboss. Dec 20 later: deeper, per Adam ("more sunken"). */
 .hl h1{color:#d3cec5}
 .hl{opacity:.65} /* Dec 21: Adam: fade the big headlines more */
@@ -113,7 +117,7 @@ details[open] summary b{color:var(--a)}
 .contact{margin-top:40px;padding-top:24px;border-top:1px solid var(--a)}
 .mail{font:500 clamp(24px,3.2vw,38px)/1.2 var(--serif);overflow-wrap:anywhere;margin:6px 0 0}
 .mail a{text-decoration-color:var(--a)}
-.elsewhere{margin:14px 0 0;font-size:16px}.elsewhere a{color:var(--soft);text-decoration-color:var(--a);text-underline-offset:3px}.elsewhere a:hover{color:var(--ink)}
+.elsewhere{margin:14px 0 0;font-size:16px}.cv{margin:-.2em 0 0;font-size:15px}.edu{margin:34px 0 14px}.elsewhere a{color:var(--soft);text-decoration-color:var(--a);text-underline-offset:3px}.elsewhere a:hover{color:var(--ink)}
 
 /* The footer dot sits on the side line, not on the text. */
 .foot{padding:40px 0 34px;color:var(--soft);font-size:14px}
@@ -207,11 +211,14 @@ details[open] summary b{color:var(--a)}
 <figure><button class="stage" type="button" aria-label="Next picture of CleanCrew"><img src="images/cleancrew-title.jpg?v=a6db70aa" alt="CleanCrew mobile app concept, title board" data-cap="CleanCrew mobile app concept, title board" loading="lazy" class="on"><img src="images/cleancrew-home.jpg?v=4511be9b" alt="CleanCrew home screen with reported litter cards" data-cap="CleanCrew home screen with reported litter cards" loading="lazy"><img src="images/cleancrew-map.jpg?v=75159148" alt="CleanCrew map view for tagging litter" data-cap="CleanCrew map view for tagging litter" loading="lazy"><img src="images/cleancrew-profile.jpg?v=91d11ea0" alt="CleanCrew profile and points shop screens" data-cap="CleanCrew profile and points shop screens" loading="lazy"><img src="images/cleancrew-desktop.jpg?v=5cdbd30e" alt="CleanCrew desktop app on a laptop" data-cap="CleanCrew desktop app on a laptop" loading="lazy"><img src="images/cleancrew-screens-1.jpg?v=7e4af9ae" alt="CleanCrew screen set: welcome, sign up, log in, home, profile, chat and map" data-cap="CleanCrew screen set: welcome, sign up, log in, home, profile, chat and map" loading="lazy"><img src="images/cleancrew-screens-2.jpg?v=88879768" alt="CleanCrew screen set: map views, profile, points shop and before and after photos" data-cap="CleanCrew screen set: map views, profile, points shop and before and after photos" loading="lazy"><img src="images/cleancrew-colors.jpg?v=2c2c486e" alt="CleanCrew colors, typography and icons" data-cap="CleanCrew colors, typography and icons" loading="lazy"></button><div class="pager" role="group" aria-label="Pictures"><button type="button" aria-current="true" aria-label="Picture 1 of 8">01</button><button type="button" aria-current="false" aria-label="Picture 2 of 8">02</button><button type="button" aria-current="false" aria-label="Picture 3 of 8">03</button><button type="button" aria-current="false" aria-label="Picture 4 of 8">04</button><button type="button" aria-current="false" aria-label="Picture 5 of 8">05</button><button type="button" aria-current="false" aria-label="Picture 6 of 8">06</button><button type="button" aria-current="false" aria-label="Picture 7 of 8">07</button><button type="button" aria-current="false" aria-label="Picture 8 of 8">08</button></div><figcaption class="cap">CleanCrew mobile app concept, title board</figcaption></figure></div>
 </details></li></ul></section><section class="panel" id="about" data-ink="k" data-head="Nice to meet you." aria-label="About"><h2 class="nojs-only">About</h2><div class="about"><div><img class="portrait" src="images/adam-bw.jpg?v=200aad6f" alt="Adam Allingham" width="112" height="112"><p>I’m a graphic designer with a background in book cover design, layout and commercial print. I’ve freelanced since 2011, designing book covers, branding and print pieces for independent clients, and I’m open to new projects.</p>
 <p>I’m an AI enthusiast, too. I use AI coding tools regularly to build my own software, from budgeting apps to a system for managing and overseeing AI agents.</p>
-<div class="contact" id="contact"><p class="sc">Contact</p><p>Open to full-time, part-time, contract and remote production art and design work.</p><p class="mail"><a href="mailto:aallingham64@gmail.com">aallingham64@gmail.com</a></p><p class="elsewhere"><a href="https://www.linkedin.com/in/adam-allingham-21553075/" rel="me noopener">LinkedIn</a></p></div></div><div><ul class="jobs">
+<p class="elsewhere cv"><a href="resume/adam-allingham-resume.pdf" type="application/pdf">Resume (PDF)</a></p><div class="contact" id="contact"><p class="sc">Contact</p><p>Open to full-time, part-time, contract and remote production art and design work.</p><p class="mail"><a href="mailto:aallingham64@gmail.com">aallingham64@gmail.com</a></p><p class="elsewhere"><a href="https://www.linkedin.com/in/adam-allingham-21553075/" rel="me noopener">LinkedIn</a></p></div></div><div><ul class="jobs">
     <li><span>2014 to 2017</span><div><h3>Production artist and graphic designer, Montco Advertising Specialties</h3><p>Took over the art department two weeks after hire and was its sole artist for nearly three years, preparing and proofing all client artwork. Calibrated the Canon production press twice daily and matched color on jobs that called for it.</p></div></li>
     <li><span>2011 to now</span><div><h3>Freelance graphic designer</h3><p>Book covers, branding and print pieces for independent clients. Open to new projects.</p></div></li>
     <li><span>2003 to 2013</span><div><h3>Digital asset technician, Reed Technology</h3><p>Processed and cleaned up digital copies of patent documents and prepared each patent’s front-page drawing.</p></div></li>
     <li><span>2018 to now</span><div><h3>Homemaker</h3><p>Raising my son at home, a time I’m grateful for.</p></div></li>
+  </ul><p class="sc edu">Education</p><ul class="jobs">
+    <li><span>2018</span><div><h3>UI/UX design certificate</h3><p>CareerFoundry, a mentored online program.</p></div></li>
+    <li><span>2006</span><div><h3>Associate degree, general communications</h3><p>Bucks County Community College.</p></div></li>
   </ul></div></div></section>
 </div>
 <footer class="foot"><span class="dot" aria-hidden="true"></span>© 2026 Adam Allingham</footer>
@@ -321,6 +328,22 @@ details[open] summary b{color:var(--a)}
   }));
   addEventListener('hashchange', () => route(true));
   addEventListener('resize', placeRun);
+  /* Reserve the height of the longest headline so every headline centers in the same space. */
+  const hl = h1 && h1.parentElement;
+  function sizeHead() {
+    if (!hl) return;
+    let m = 0;
+    panels.forEach(p => {
+      const c = h1.cloneNode(false); c.className = 'measure'; c.removeAttribute('id'); c.setAttribute('aria-hidden', 'true');
+      c.textContent = p.dataset.head || ''; hl.appendChild(c);
+      const cs = getComputedStyle(c);
+      m = Math.max(m, c.getBoundingClientRect().height - parseFloat(cs.paddingBottom || 0));
+      c.remove();
+    });
+    if (m > 0) hl.style.setProperty('--hlh', Math.ceil(m) + 'px');
+  }
+  sizeHead(); addEventListener('resize', sizeHead);
+  if (document.fonts) document.fonts.ready.then(sizeHead);
   document.querySelector('.tabs').addEventListener('scroll', placeRun, {passive: true});
   document.querySelector('.tabs').addEventListener('keydown', e => {
     const i = tabs.indexOf(document.activeElement); if (i < 0) return;
