@@ -44,6 +44,9 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .hl h1{font:500 1em/1.1 var(--serif);letter-spacing:-.015em;max-width:15em;margin:0;min-height:2.24em}
 /* Dec 20, Adam: headline pressed into the page, like a blind deboss. Dec 20 later: deeper, per Adam ("more sunken"). */
 .hl h1{color:#d3cec5}
+.hl{opacity:.65} /* Dec 21: Adam: fade the big headlines more */
+/* Dec 21: headline gradient, indigo into each tab's accent color (Adam: all four); was preview: headline in a gradient that follows the background glow (lower left to upper right) */
+@supports ((-webkit-background-clip:text) or (background-clip:text)){.hl h1{width:fit-content;background:linear-gradient(20deg,#5f62a4 0%,#7477b8 50%,#8a8dca 100%);background:linear-gradient(20deg,#5f62a4 0%,color-mix(in srgb,var(--a) 70%,#8a8dca) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}}
 
 /* The open tab's color takes the line from the tab bar down through the work. */
 .work{position:relative}
